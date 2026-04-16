@@ -31,6 +31,15 @@ And Finally, issue the command (you can use any argument after, the point is, th
 
 <img width="592" height="385" alt="image" src="https://github.com/user-attachments/assets/8184b7cc-9892-4e43-8046-5bdac5bae0d7" />
 
+Congratulations. You're now the root user!
+
+BUT... we are NOT done yet. ALMOST! You'll notice pretty quickly how your commands will simply echo back to you and not produce any output. This is what we call a Blind Root Shell. You're so close... but oh so far. So now what?
+
+Well, here's an idea. What if you started another listener from WITHIN the Blind Root Shell? It's similar to how you ran the PHP reverse shell script before, but this time you're using bash.
+
+<img width="425" height="299" alt="image" src="https://github.com/user-attachments/assets/315202a1-a6a8-4b3b-bb63-15ac05c99f36" />
+
+And now you're out of the Blind Root Shell. Horray! Now you can head to the root directory without any issues and earn you root flag
 
 
 
