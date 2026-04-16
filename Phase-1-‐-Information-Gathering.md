@@ -15,6 +15,7 @@ _**Ports Discovered: 22 (ssh), 80 (http)**_
 A website? You know what THAT means...
 
 _**- Dirb (results below)**_
+
 <img width="434" height="468" alt="image" src="https://github.com/user-attachments/assets/69b72bd0-4b67-49d5-8b38-db00dd664c1e" />
 
 Looks like we've found ourselves an /administrator directory. Lets check out the site first:
